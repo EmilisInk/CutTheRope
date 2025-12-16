@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 2
   tags:
   - Rope
+  - Star
+  - Candy
+  - Hat
   layers:
   - Default
   - TransparentFX
