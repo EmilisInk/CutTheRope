@@ -20,12 +20,14 @@ public class Rope : MonoBehaviour
     void GenerateRope()
     {
         var count = (int)(Vector3.Distance(pin.transform.position, candy.position) / offset);
-        
+
+        var ropeParent = new GameObject("Rope");
         var pos = pin.transform.position;
         for (int i = 0; i < count; i++)
         {
             var joint = Instantiate(ropePrefab, pos, Quaternion.identity);
             joint.name += i;
+            joint.transform.parent = ropeParent.transform;
 
             pos = Vector3.Lerp(pin.transform.position, candy.position, (i / (float)count));
 

@@ -8,8 +8,7 @@ public class Cursor : MonoBehaviour
     {
         if(other.gameObject.CompareTag("Rope"))
         {
-            Destroy(other.gameObject.GetComponent<Joint2D>());
-            
+            Destroy(other.transform.parent.gameObject);
         }
 
     }
